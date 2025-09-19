@@ -6,6 +6,7 @@ import Javascripticone from './logoicon/javascripticone.svg'
 import Reacticone from './logoicon/reacticone.svg'
 import Nodejsicone from './logoicon/nodejsicon.svg'
 import Mongodbicone from './logoicon/mongodbicone.svg'
+import Dockericone from './logoicon/docker.svg'
 import Facepicture from './seeeb.png'
 const Heromain = () => {
     return (
@@ -38,7 +39,8 @@ const Heromain = () => {
                                 <li><img src={Javascripticone} alt='Javascript'/></li>
                                 <li><img src={Reacticone} alt='React'/></li>
                                 <li><img src={Nodejsicone} alt='Nodejs'/></li>
-                                <li><img src={Mongodbicone} alt='Mongodb'/></li>
+                                <li><img src={Mongodbicone} alt='Mongodb'/></li>                            
+                                <li><img src={Dockericone} alt='Docker'/></li>
                             </ul>
                         </div>
                     </div>

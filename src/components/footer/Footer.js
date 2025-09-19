@@ -5,7 +5,7 @@ const Footer = () => {
         <div className="footer">
             <div className="div1">
                 <i class="fa-solid fa-location-dot"></i>
-                <p>Basé sur Nouméa</p>
+                <p>Basé sur Grenoble</p>
             </div>
             <div className="div2">
                 <i class="fa-solid fa-envelope"></i>

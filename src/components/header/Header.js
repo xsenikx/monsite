@@ -50,9 +50,10 @@ const Header = () => {
                 </div>
             <ul className="navbar__links">
                 <li>
-                    <a href="#home">
-                        Home
-                    </a>
+                    {" "}
+                    <Link to="/" onClick={() => window.scrollTo(0, 0)}>
+                            Home
+                    </Link>
                 </li>
                 <li>
                     {" "}
